@@ -1,3 +1,4 @@
+\usepackage[T1]{fontenc}    % listings with " need T1 in current LaTeX
 \usepackage{geometry}
 \geometry{
     width=5.5in,
